@@ -145,7 +145,7 @@ The main goals of Membrane are:
 
 We chose Elixir for Membrane because it's a modern, high-level, easy-to-learn language, that lets us rapidly develop media solutions. Elixir's main selling points are built-in parallelism and fault-tolerance features, so we can build scalable systems that are self-healing. It also runs on the battle-tested BEAM VM, that's been widely used and actively developed since the '80s. When we need the performance of a low-level language, we delegate to Rust or C.
 
-If you don't know Elixir, try [this tutorial](https://elixir-lang.org/getting-started) - it shouldn't take long and you'll know more than enough to get started with Membrane.
+If you don't know Elixir, try [this tutorial](https://hexdocs.pm/elixir/introduction.html) - it shouldn't take long and you'll know more than enough to get started with Membrane.
 
 ## Supported platforms
 
